@@ -1,0 +1,19 @@
+<svg width="71" height="71" viewBox="0 0 71 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1464_74)">
+<mask id="mask0_1464_74" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="71" height="71">
+<path d="M71 0H0V71H71V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_1464_74)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M35.5 0H0V35.5H35.5V71H71V35.5H35.5V0Z" fill="url(#paint0_linear_1464_74)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1464_74" x1="62.835" y1="-3.55985e-06" x2="14.0225" y2="54.1375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<clipPath id="clip0_1464_74">
+<rect width="71" height="71" fill="white"/>
+</clipPath>
+</defs>
+</svg>
